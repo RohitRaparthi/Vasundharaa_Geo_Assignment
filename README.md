@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# 🚀 React Developer Intern Assignment  
+**Vasundharaa Geo Technologies Pvt. Ltd.**
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a single-page React application built as part of the **React Developer Intern assignment**.  
+It demonstrates strong fundamentals in **React state management, side-effects, form handling, UI synchronization, and component modularity**, using **CSS** for styling.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Tech Stack
 
-### `npm start`
+- **React**
+- **Node.js** ≥ 18
+- **JavaScript (ES6+)**
+- **CSS**
+- **Browser LocalStorage API**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ⚙️ Steps to Run the Project Locally
 
-### `npm test`
+### 1️⃣ Prerequisites
+- Node.js version **18.x or higher**
+- npm or yarn
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 2️⃣ Installation
+```bash
+npm install
+npm start
+```
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📁 Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+src/
+├── components/
+│   ├── Todo/
+│   │   ├── TodoApp.js
+│   │   ├── TodoItem.js
+│   │   └── TodoFilters.js
+│   ├── Forms/
+│   │   └── UserForm.jsx
+│   ├── Progress/
+│   │   └── MultiProgressBar.jsx
+│   ├── Timer/
+│   │   └── CountdownTimer.jsx
+│   └── Search/
+│       └── SearchList.jsx
+│   
+├── App.js
+├── main.js
+└── index.css
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📝 Features Implemented
 
-### `npm run eject`
+### ✅ Task 1 – Enhanced Todo App
+- Add, delete, and complete tasks  
+- Task priority (Low / Medium / High)  
+- Filter tasks (All / Active / Completed)  
+- Persistent storage using `localStorage`  
+- Clean, responsive UI with proper spacing  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### ✅ Task 2 – Form Handling & Validation
+- Controlled inputs (Name, Email, ID, Password)  
+- Show / Hide password toggle  
+- Inline validation with error messages  
+- Valid email format check  
+- Displays submitted data  
+- Clears form after successful submission  
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### ✅ Task 3 – Dynamic Multi-Input Progress Bar
+- Three numeric inputs (0–100)  
+- Single progress bar split into **three colored segments**  
+- Each input controls its segment width  
+- Remaining unused percentage displayed as neutral space  
+- Real-time UI updates with animation  
+- Input value clamping to prevent invalid values  
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### ✅ Task 4 – Advanced Countdown Timer
+- Configurable start time (seconds)  
+- Default value: **10 seconds**  
+- Start / Pause / Resume / Reset controls  
+- Millisecond-level countdown  
+- Status display (Idle, Running, Paused, Completed)  
+- Prevents multiple timers  
+- Timer state persists on page refresh  
+- **“Time’s up!”** message on completion  
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+### ✅ Task 5 – Live Search with Highlighting
+- Case-insensitive live search  
+- Highlights matching text in results  
+- Supports multiple matches in a single string  
+- Displays count of matching results  
+- Shows **“No matches found”** message when applicable  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## 🧠 Key Concepts Demonstrated
+- React Hooks (`useState`, `useEffect`, `useRef`)  
+- Controlled components & validation  
+- Side-effect handling  
+- LocalStorage persistence  
+- Component reusability and modular design  
+- Clean UI state synchronization  
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 👤 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Rohit Raparthi**  
+📧 [rohit.raparthi2003@gmail.com](mailto:rohit.raparthi2003@gmail.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/rohit-raparthi/) / [GitHub](https://github.com/RohitRaparthi/)

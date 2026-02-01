@@ -1,0 +1,21 @@
+.search-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.highlight {
+  background-color: #fde68a;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.count {
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.no-results {
+  color: #dc2626;
+  font-weight: 500;
+}

@@ -1,0 +1,32 @@
+.timer {
+  text-align: center;
+}
+
+.timer input {
+  width: 120px;
+  margin-bottom: 12px;
+}
+
+.time {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 12px 0;
+  color: #1e40af;
+}
+
+.status {
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.done {
+  margin-top: 14px;
+  color: #dc2626;
+  font-weight: 600;
+}

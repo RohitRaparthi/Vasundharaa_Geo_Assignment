@@ -1,0 +1,60 @@
+
+.todo-input-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.filter-row button {
+  padding: 8px 14px;
+  background-color: #e0e7ff;
+  color: #1e3a8a;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+.active-filter {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.todo + .todo {
+  margin-top: 12px;
+}
+
+.todo span {
+  font-size: 14px;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-actions button {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.done span {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
